@@ -34,6 +34,7 @@ The embedded application code features a non-blocking `millis()` architecture to
 ### 3. Real-Time Cloud Telemetry Dashboard
 Sensor values are structured and dispatched using HTTP REST API methods to channel charts on ThingSpeak for persistent timeline tracking.
 ![ThingSpeak Cloud Dashboard](images/03_cloud_dashboard_view1.png)
+![ThingSpeak Cloud Dashboard 2](images/03_cloud_dashboard_view2.png)
 
 ### 4. Local Python Backup Automation Pipeline
 A secondary Python-driven simulation script is included to generate fallback environmental data logs locally on a machine, auto-exporting data reports and tables.
@@ -41,7 +42,7 @@ A secondary Python-driven simulation script is included to generate fallback env
 
 ### 5. Automated Environmental Trend Reports
 The data processing engine automatically renders high-resolution analytical trend charts mapping structural gas index and temperature deviations.
-![Matplotlib Report Charts](images/04_analysis_plots.png)
+![Matplotlib Report Charts](outputs/pollution_analysis_report.png)
 
 ### 6. CSV Database Logging Backend
 All continuous datastreams are persistently structured and preserved in standard comma-delimited formats to secure chronological records.
